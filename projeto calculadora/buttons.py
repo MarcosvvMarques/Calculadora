@@ -7,7 +7,7 @@ class Button(QPushButton):
         super().__init__(text, parent)
         self.configStyle()
 
-    def configStyle(self):
+    def configStyle(self):  # Estilo básico para os botões
         self.setStyleSheet(f"""
             QPushButton {{
                 font-size: 25px; padding: 15px; background-color: {WHITE};
@@ -24,6 +24,7 @@ class ButtonsGrid(QGridLayout):
         super().__init__(*args, **kwargs)
         self.display = display
         self.info = info
+        # (layout dos botões)
         self._grid_mask = [
             ['C', '◀', '^', '/'], ['7', '8', '9', '*'],
             ['4', '5', '6', '-'], ['1', '2', '3', '+'], ['',  '0', '.', '='],

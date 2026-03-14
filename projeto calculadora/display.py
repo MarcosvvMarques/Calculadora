@@ -8,6 +8,7 @@ class Display(QLineEdit):
         self.configStyle()
 
     def configStyle(self):
+        # Estilização do visor
         self.setStyleSheet(
             'font-size: 40px; border: none; background: transparent;')
         self.setMinimumHeight(80)

@@ -19,14 +19,17 @@ if __name__ == '__main__':
     info = Info('')
     window.addWidgetToVLayout(info)
 
+    # Criando o display e adicionamos na janela
     display = Display()
     window.addWidgetToVLayout(display)
     window.display = display  # type: ignore
 
+    # Criando a grade e adicionando na janela
     buttons_grid = ButtonsGrid(display, info)
     window.addLayoutToVLayout(buttons_grid)
     window.buttons_grid = buttons_grid  # type: ignore
 
+    # Configurações finais e exibição
     icon = QIcon(str(WINDOW_ICON_PATH))
     window.setWindowIcon(icon)
     app.setWindowIcon(icon)

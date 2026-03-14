@@ -3,7 +3,7 @@ from pathlib import Path
 
 # Configuração de caminhos para funcionar no PC e no .exe
 if getattr(sys, 'frozen', False):
-    ROOT_DIR = Path(sys._MEIPASS)
+    ROOT_DIR = Path(sys._MEIPASS)  # type: ignore
 else:
     ROOT_DIR = Path(__file__).parent
 
